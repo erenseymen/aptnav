@@ -12,7 +12,7 @@ keywords = ["apt", "debian", "ubuntu", "tui", "packages"]
 categories = ["command-line-utilities"]
 
 [dependencies]
-ratatui = "0.29"
+ratatui = "0.30"
 crossterm = "0.28"
 memmap2 = "0.9"
 memchr = "2.7"
